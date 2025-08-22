@@ -1,0 +1,7 @@
+{
+  "name": "FitBuilder Pro",
+  "description": "Um ecossistema completo de fitness que combina planos de treino e dieta personalizados gerados por IA (FitBuilder Pro) para acompanhar o seu progresso e celebrar as suas conquistas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
